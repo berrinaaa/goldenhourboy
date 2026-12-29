@@ -50,12 +50,12 @@ let typingRunId = 0;
 const FINAL_LETTER_CONTENT = {
   salutation: "Happy New Year, My Favorite Person!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Happy New Year, Abim ;_____) Honestly, one of the things I'm glad about is getting to know you. It's funny how life introduces us to people we never really expect to become this important in our days. Kamu tuh salah satu orang yang keberadaannya genuinely aku syukuri bgt bgt bgt. You're a good facee, smart, kind heart, and thoughtful person, but more than those things, I really like how you carry yourself and treat the people around you. There's something about your character that makes you a person worth knowing, and I hope you never forget that yaa.",  
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "Anyway, I'm glad we get to make it to another year together. Beruntung bgt bgt rasanya masih dikasih kesempatan buat tuker cerita sampai 2027, masih bisa saling tau kabar, dan punya banyak hal yang belum sempet kita ceritain bareng. I hope this year treats you well ya abim. Semoga semua yang lagi kamu kejar pelan pelan menemukan jalannya, semoga banyak hal baik datang tanpa harus selalu kamu perjuangin sendirian, dan semoga kamu punya lebih banyak alasan untuk menikmati hidup. You deserve a year that feels as good as the things you wish for.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "And yes, I love you, Abim. Aku harap kita bisa bertahan lama ya, bukan karena harus selalu ada setiap waktu gitu, tapi karena emang sama sama mau jaga pertemanan ini. Nanti mungkin bakal ada banyak perubahan, kesibukan, dan cerita baru di hidup masing masing, but I hope we still get to be part of each other's lives. Thank you for being one of the nicest people I've had the chance to know. Here's to more years, more stories, and more random conversations with you🤍🤍",
+  signature: "Kaiya Mackenzie",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
