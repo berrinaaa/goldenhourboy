@@ -412,7 +412,7 @@ polaroidItems.forEach((item) => {
 if (modalCloseBtn) modalCloseBtn.addEventListener("click", closePolaroidModal);
 if (modalBackdrop) modalBackdrop.addEventListener("click", closePolaroidModal);
 
-// Helper Confetti pastel
+// Helper Confetti Midnight Ocean
 function spawnConfetti(targetLayer, colors, total = 48) {
   if (!targetLayer) return;
   targetLayer.innerHTML = "";
@@ -520,7 +520,7 @@ async function startFinalLetterTyping() {
   if (!ok5) return;
 
   playConfettiChimeSound();
-  spawnConfetti(s3ConfettiLayer, ["#F7DAD9", "#FBF2C0", "#FFF8E7", "#6F4E37"], 56);
+  spawnConfetti(s3ConfettiLayer, ["#50698F", "#D8E1EA", "#F8FAFC", "#111B3A"], 56);
 }
 
 // ===== TOMBOL "READ AGAIN" -> LANGSUNG KE SCENE 1 (AMPLOP) TANPA GLIMPSE POLAROID =====
@@ -577,7 +577,7 @@ if (turnPageBtn) {
     scrapbookScrollArea.classList.add("scroll-locked");
     sceneTwoOverlay.classList.add("turning-page");
     playPaperSlideSound();
-    spawnConfetti(confettiLayer, ["#F7DAD9", "#FFD0CD", "#FBF2C0", "#6F4E37"], 48);
+    spawnConfetti(confettiLayer, ["#50698F", "#D8E1EA", "#F8FAFC", "#111B3A"], 48);
 
     setTimeout(() => {
       sceneThreeOverlay.classList.add("active");
